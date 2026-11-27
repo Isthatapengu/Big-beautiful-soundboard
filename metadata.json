@@ -1,0 +1,6 @@
+{
+  "name": "The Big Beautiful Soundboard",
+  "description": "A color-coded drag-and-drop B sentence soundboard with custom voice recording and MP3 clip playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
